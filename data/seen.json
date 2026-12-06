@@ -1,17 +1,5 @@
 {
   "urls": [
-    "https://techcrunch.com/2026/08/07/after-rippling-blew-millions-on-ai-in-months-it-built-an-employee-roi-tool/",
-    "https://www.theverge.com/entertainment/976939/roku-fairground-ai-fast-channel",
-    "https://www.theverge.com/ai-artificial-intelligence/976948/openai-astra-model-pause-critical-cyber-capabilities",
-    "https://www.theverge.com/podcast/976784/google-deepmind-ai-race-vergecast",
-    "https://techcrunch.com/2026/08/07/cloudflare-launches-kitesurf-a-browser-built-for-ai-agents/",
-    "https://openai.com/index/responding-next-frontier-critical-cyber-capabilities",
-    "https://gigazine.net/news/20260807-grokipedia/",
-    "https://techcrunch.com/2026/08/07/airbnb-says-ai-is-helping-it-ship-features-faster-as-it-tests-a-new-search-function/",
-    "https://techcrunch.com/podcast/jill-lepore-on-the-artificial-state-and-why-silicon-valleys-leaders-are-bad-sci-fi-readers/",
-    "https://www.itmedia.co.jp/aiplus/article/2608/07/2000000452/",
-    "https://techcrunch.com/2026/08/07/new-mexico-court-orders-meta-to-pay-additional-567m-in-child-safety-case/",
-    "https://www.itmedia.co.jp/news/article/2608/07/2000000455/",
     "https://www.itmedia.co.jp/news/article/2608/07/2000000456/",
     "https://www.itmedia.co.jp/news/article/2608/07/2000000454/",
     "https://gigazine.net/news/20260807-tontou-spectre-v2/",
@@ -4999,7 +4987,19 @@
     "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
     "https://gigazine.net/news/20261204-artexpot-honeypots/",
     "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-    "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+    "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "https://www.anthropic.com/news/joint-statement-cryptography",
+    "https://gigazine.net/news/20261206-ebay-removes-ai-chatbot-toys/",
+    "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+    "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
+    "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "https://gigazine.net/news/20261206-anthropic-openai-statement-on-cryptography/",
+    "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+    "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+    "https://gigazine.net/news/20261205-crashtral-mistral-crash-dynamics/",
+    "https://openai.com/index/joint-statement-recent-advances-cryptography"
   ],
-  "last_updated": "2026-12-05T03:28:02.073729+00:00"
+  "last_updated": "2026-12-06T03:05:24.537550+00:00"
 }
