@@ -1,14 +1,5 @@
 {
   "urls": [
-    "https://techcrunch.com/2026/08/17/ai-automation-startup-relay-shuts-down-staff-joins-googles-chrome-team/",
-    "https://pc.watch.impress.co.jp/docs/column/semicon/2133231.html",
-    "https://pc.watch.impress.co.jp/docs/topic/present/2133218.html",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.234",
-    "https://www.technologyreview.com/2026/08/17/1142200/what-flocks-defenders-are-missing/",
-    "https://techcrunch.com/2026/08/17/amazon-once-an-online-bookseller-is-destroying-rare-books-to-train-ai-models/",
-    "https://techcrunch.com/2026/08/17/groq-raises-350m-to-fuel-its-pivot-from-ai-chips-to-neocloud/",
-    "https://techcrunch.com/2026/08/17/nvidia-investing-1-5b-in-softbank-data-center-developer-behind-openai-project/",
-    "https://techcrunch.com/2026/08/17/wispr-raises-280m-at-2b-valuation-as-it-looks-beyond-dictation/",
     "https://gigazine.net/news/20260817-anthropic-model-2/",
     "https://www.theverge.com/ai-artificial-intelligence/980869/anthropic-claude-watermarks-synthid-text-system",
     "https://www.technologyreview.com/2026/08/17/1141568/moxie-when-kids-robot-best-friend-dies/",
@@ -4999,7 +4990,16 @@
     "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
     "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
     "https://openai.com/business/customer-stories/mozilla-firefox-security",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.345"
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+    "https://gigazine.net/news/20261213-google-paused-work-with-mercor/",
+    "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+    "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+    "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+    "https://gigazine.net/news/20261212-openai-hardware-will-not-reveal-in-2026/",
+    "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
   ],
-  "last_updated": "2026-12-12T11:45:40.421136+00:00"
+  "last_updated": "2026-12-13T09:29:56.858653+00:00"
 }
