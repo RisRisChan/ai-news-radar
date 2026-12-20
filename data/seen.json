@@ -1,15 +1,5 @@
 {
   "urls": [
-    "https://pc.watch.impress.co.jp/docs/news/2135452.html",
-    "https://www.theverge.com/ai-artificial-intelligence/984239/alabama-attorney-general-subpoena-openai-hugging-face-hack",
-    "https://gigazine.net/news/20260825-openrouter-image-benchmarks/",
-    "https://www.technologyreview.com/2026/08/25/1141907/dispatch-shanghai-humanoid-robot-carnival/",
-    "https://gigazine.net/news/20260825-pipette-phone-ai/",
-    "https://www.itmedia.co.jp/aiplus/article/2608/25/2000000748/",
-    "https://openai.com/index/the-full-stack-behind-abundant-intelligence",
-    "https://openai.com/index/jalapeno-first-results",
-    "https://www.itmedia.co.jp/aiplus/article/2608/25/2000000747/",
-    "https://kn.itmedia.co.jp/kn/article/2608/25/2000000716/",
     "https://gigazine.net/news/20260825-alibaba-wan-3-0/",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.245",
     "https://www.itmedia.co.jp/aiplus/article/2608/25/2000000744/",
@@ -4999,7 +4989,17 @@
     "https://openai.com/business/customer-stories/abundance-wealth-counselors",
     "https://openai.com/business/customer-stories/qodo",
     "https://openai.com/index/market-beyond-your-means",
-    "https://openai.com/index/faster-inference-with-etched"
+    "https://openai.com/index/faster-inference-with-etched",
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+    "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+    "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+    "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+    "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+    "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
+    "https://www.itmedia.co.jp/news/article/2612/19/2000004164/"
   ],
-  "last_updated": "2026-12-19T01:04:20.535754+00:00"
+  "last_updated": "2026-12-20T00:35:54.633536+00:00"
 }
