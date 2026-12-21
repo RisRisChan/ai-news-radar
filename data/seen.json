@@ -1,20 +1,5 @@
 {
   "urls": [
-    "https://gigazine.net/news/20260825-alibaba-wan-3-0/",
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.245",
-    "https://www.itmedia.co.jp/aiplus/article/2608/25/2000000744/",
-    "https://atmarkit.itmedia.co.jp/ait/articles/2608/25/news033.html",
-    "https://atmarkit.itmedia.co.jp/ait/articles/2608/25/news055.html",
-    "https://www.itmedia.co.jp/aiplus/article/2608/25/2000000738/",
-    "https://gigazine.net/news/20260825-nvidia-spacexai-vera-space/",
-    "https://www.itmedia.co.jp/aiplus/article/2608/25/2000000689/",
-    "https://gigazine.net/news/20260825-journalism-help-expose-bad-science/",
-    "https://gigazine.net/news/20260825-meta-rdma-protocol-metaroce/",
-    "https://pc.watch.impress.co.jp/docs/news/2135253.html",
-    "https://gigazine.net/news/20260825-iphone-ai-benchmark/",
-    "https://gigazine.net/news/20260825-trust-agent-triage/",
-    "https://techcrunch.com/2026/08/24/situational-awareness-star-ai-hedge-fund-that-nearly-imploded-now-being-probed-by-the-sec/",
-    "https://openai.com/index/disrupting-malicious-uses-of-ai-influence-campaign-russia",
     "https://openai.com/index/introducing-admin-plugin",
     "https://www.anthropic.com/news/wellbeing-research-grants",
     "https://monoist.itmedia.co.jp/mn/articles/2608/25/news043.html",
@@ -4999,7 +4984,22 @@
     "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
     "https://www.theverge.com/tech/1059462/best-things-installer-2026",
     "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
-    "https://www.itmedia.co.jp/news/article/2612/19/2000004164/"
+    "https://www.itmedia.co.jp/news/article/2612/19/2000004164/",
+    "https://pc.watch.impress.co.jp/docs/news/todays_sales/2166374.html",
+    "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004215/",
+    "https://www.itmedia.co.jp/enterprise/articles/2612/18/news006.html",
+    "https://www.itmedia.co.jp/news/article/2612/21/2000004162/",
+    "https://gigazine.net/news/20261221-problem-finding/",
+    "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
+    "https://kn.itmedia.co.jp/kn/article/2612/21/2000004194/",
+    "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+    "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+    "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+    "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+    "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "https://gigazine.net/news/20261220-the-narrow-case-for-jev/",
+    "https://gigazine.net/news/20261220-onlook/",
+    "https://gigazine.net/news/20261220-apple-iphone-duo-benchmark/"
   ],
-  "last_updated": "2026-12-20T00:35:54.633536+00:00"
+  "last_updated": "2026-12-21T00:59:32.887207+00:00"
 }
