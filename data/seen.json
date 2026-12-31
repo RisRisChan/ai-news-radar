@@ -1,19 +1,5 @@
 {
   "urls": [
-    "https://techcrunch.com/2026/09/03/googles-latest-ai-weather-model-gives-you-no-excuse-to-forget-your-umbrella/",
-    "https://www.theverge.com/tech/988921/weather-forecast-ai-model-google-satellite-update",
-    "https://pc.watch.impress.co.jp/docs/news/2138142.html",
-    "https://www.itmedia.co.jp/aiplus/article/2609/03/2000001144/",
-    "https://www.itmedia.co.jp/aiplus/article/2609/03/2000001150/",
-    "https://openai.com/index/daybreak-for-frontline-defenders",
-    "https://gigazine.net/news/20260903-ai-skeptic-predictions/",
-    "https://techcrunch.com/2026/09/03/nvidia-confirms-it-will-buy-hugging-face-for-12-9-billion/",
-    "https://www.theverge.com/tech/985474/nvidia-buying-hugging-face-deal",
-    "https://openai.com/index/legora-financial-statement-review-with-astra",
-    "https://openai.com/index/playco-game-prototyping-with-astra",
-    "https://gigazine.net/news/20260903-perplexity-source-behind-ai/",
-    "https://gigazine.net/news/20260903-microsofts-office-ai/",
-    "https://www.itmedia.co.jp/news/article/2609/03/2000001124/",
     "https://pc.watch.impress.co.jp/docs/news/2137979.html",
     "https://gigazine.net/news/20260903-nyc-school-system-ban-ai-middle-school/",
     "https://gigazine.net/news/20260903-google-mantis-open-source/",
@@ -4999,7 +4985,21 @@
     "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
     "https://gigazine.net/news/20261229-airbnb-chatgpt-confidential-files/",
     "https://gigazine.net/news/20261229-tools-for-a-golden-library/",
-    "https://gigazine.net/news/20261229-codex-iphone-app/"
+    "https://gigazine.net/news/20261229-codex-iphone-app/",
+    "https://gigazine.net/news/20261231-alphafold-ai-mathematicians/",
+    "https://www.itmedia.co.jp/news/article/2612/31/2000004474/",
+    "https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/",
+    "https://www.itmedia.co.jp/business/articles/2612/31/news004.html",
+    "https://www.itmedia.co.jp/business/articles/2612/31/news003.html",
+    "https://pc.watch.impress.co.jp/docs/column/gyokai/2168642.html",
+    "https://pc.watch.impress.co.jp/docs/column/ai-relay/2168677.html",
+    "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "https://gigazine.net/news/20261230-open-notebook/",
+    "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+    "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+    "https://gigazine.net/news/20261230-google-gemini-attack/"
   ],
-  "last_updated": "2026-12-30T02:31:43.800503+00:00"
+  "last_updated": "2026-12-31T02:18:57.788178+00:00"
 }
