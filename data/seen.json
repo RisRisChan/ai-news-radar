@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://pc.watch.impress.co.jp/docs/news/2137979.html",
-    "https://gigazine.net/news/20260903-nyc-school-system-ban-ai-middle-school/",
-    "https://gigazine.net/news/20260903-google-mantis-open-source/",
-    "https://gigazine.net/news/20260903-trump-administration-sides-with-openai-in-lawsuit-against-nyt/",
-    "https://www.itmedia.co.jp/news/article/2609/03/2000001114/",
-    "https://gigazine.net/news/20260903-claude-commerce-agents/",
     "https://gigazine.net/news/20260903-gemini-3-8-flash-cyber/",
     "https://www.itmedia.co.jp/enterprise/articles/2609/03/news041.html",
     "https://www.itmedia.co.jp/business/articles/2609/03/news043.html",
@@ -4999,7 +4993,13 @@
     "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
     "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
     "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-    "https://gigazine.net/news/20261230-google-gemini-attack/"
+    "https://gigazine.net/news/20261230-google-gemini-attack/",
+    "https://www.itmedia.co.jp/business/articles/2701/01/news005.html",
+    "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+    "https://gigazine.net/news/20261231-crawl4ai/",
+    "https://www.itmedia.co.jp/news/article/2612/31/2000004461/"
   ],
-  "last_updated": "2026-12-31T02:18:57.788178+00:00"
+  "last_updated": "2027-01-01T02:32:05.227217+00:00"
 }
